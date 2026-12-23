@@ -35,9 +35,9 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ven
 import makefun_bars  # noqa: E402
 
 # --- Strategy parameters -----------------------------------------------------------
-FAST_SPAN = 8
-SLOW_SPAN = 21
-MOM_LOOKBACK = 6
+FAST_SPAN = 8  # fast EMA span (bars)
+SLOW_SPAN = 21  # slow EMA span (bars)
+MOM_LOOKBACK = 6  # bars back for the positive rate-of-change check
 VOL_LOOKBACK = 12
 VOL_MIN = 0.0015   # ~0.15% mean absolute hourly return: floor, skips dead symbols
 VOL_MAX = 0.06     # 6% mean absolute hourly return: ceiling, skips blow-off symbols
